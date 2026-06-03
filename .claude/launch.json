@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pomodoro",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "pomodoro", "-l", "3456"],
+      "port": 3456
+    }
+  ]
+}
