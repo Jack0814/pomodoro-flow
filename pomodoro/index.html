@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>番茄钟 Flow</title>
+<meta name="description" content="简洁优雅的番茄钟计时器，帮助你专注工作、高效休息。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -201,7 +203,7 @@
   <h1>🍅 番茄钟 Flow</h1>
   <div class="mode-label" id="modeLabel">专注时间</div>
 
-  <div class="timer-ring" id="timerRing">
+  <div class="timer-ring" id="timerRing" role="timer" aria-live="polite">
     <svg viewBox="0 0 260 260">
       <circle class="bg" cx="130" cy="130" r="115" />
       <circle class="progress" id="progress" cx="130" cy="130" r="115"
@@ -211,8 +213,8 @@
   </div>
 
   <div class="controls">
-    <button class="btn btn-primary" id="startBtn">开始</button>
-    <button class="btn btn-secondary" id="resetBtn">重置</button>
+    <button class="btn btn-primary" id="startBtn" aria-label="开始计时">开始</button>
+    <button class="btn btn-secondary" id="resetBtn" aria-label="重置计时器">重置</button>
   </div>
 
   <div class="stats">
